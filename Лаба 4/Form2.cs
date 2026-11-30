@@ -16,5 +16,20 @@ namespace Лаба_4
         {
             InitializeComponent();
         }
+
+        // Кнопка возврата на первую форму
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            // Находим открытую первую форму и показываем её
+            foreach (Form f in Application.OpenForms)
+            {
+                if (f is Form1)
+                {
+                    f.Show();
+                    break;
+                }
+            }
+            this.Close(); // Закрываем вторую форму
+        }
     }
 }
